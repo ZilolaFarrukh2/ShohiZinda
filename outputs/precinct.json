@@ -1,0 +1,54 @@
+{
+  "source": "OpenStreetMap relation 17141908, retrieved 24.12.2026 (\u00a9 OpenStreetMap contributors, ODbL)",
+  "reference_point": {
+    "lat": 39.6624809,
+    "lon": 66.9878108
+  },
+  "projection": "local equirectangular in metres about reference point",
+  "main_precinct": {
+    "way_id": "203544496",
+    "vertices": 31,
+    "area_m2": 8517.1,
+    "centroid_east_m": 11.1,
+    "centroid_north_m": 8.6,
+    "perimeter_m": 514.0,
+    "bbox_ns_m": 190.2,
+    "bbox_ew_m": 79.7,
+    "lat_min": 39.6617254,
+    "lat_max": 39.6634457,
+    "lon_min": 66.9875174,
+    "lon_max": 66.9884471
+  },
+  "other_outer_rings": [
+    {
+      "way_id": "919288030",
+      "vertices": 3,
+      "area_m2": 41.0,
+      "centroid_east_m": -1.5,
+      "centroid_north_m": -89.3,
+      "perimeter_m": 32.3,
+      "bbox_ns_m": 6.9,
+      "bbox_ew_m": 12.8,
+      "lat_min": 39.6616457,
+      "lat_max": 39.6617083,
+      "lon_min": 66.9877387,
+      "lon_max": 66.9878881
+    },
+    {
+      "way_id": "919288025",
+      "vertices": 5,
+      "area_m2": 21.9,
+      "centroid_east_m": 11.6,
+      "centroid_north_m": -91.0,
+      "perimeter_m": 31.3,
+      "bbox_ns_m": 3.6,
+      "bbox_ew_m": 14.2,
+      "lat_min": 39.661638,
+      "lat_max": 39.6616705,
+      "lon_min": 66.9878881,
+      "lon_max": 66.9880539
+    }
+  ],
+  "total_outer_area_m2": 8580.0,
+  "note": "OSM precinct outline of the ensemble; footprint outlines inside it are building ways, not a measured survey. '~0.85 ha' on the slides = main ring area (8,517 m2)."
+}

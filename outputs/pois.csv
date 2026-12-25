@@ -1,0 +1,63 @@
+osm_type,osm_id,name,category,lat,lon,east_m,north_m,dist_m,direction,tags
+node,7334587182,,tomb / mausoleum node,39.6624783,66.9878878,6.6,-0.3,6.6,E,historic=tomb
+node,4851348024,Sakkiz qirrali maqbara,tomb / mausoleum node,39.6624033,66.9878191,0.7,-8.6,8.6,S,historic=tomb;name=Sakkiz qirrali maqbara;wikidata=Q20536425;wikimedia_commons=Category:Octagonal Mausoleum (Shah-i-Zinda);wikipedia=ru:Мавзолей «Восьмигранник»
+node,6745527033,,tomb / mausoleum node,39.6624830,66.9877072,-8.9,0.2,8.9,W,historic=tomb
+node,7334587181,,tomb / mausoleum node,39.6624227,66.9877059,-9.0,-6.4,11.1,SW,historic=tomb
+node,7334587183,,tomb / mausoleum node,39.6625785,66.9877260,-7.3,10.8,13.0,NW,historic=tomb
+relation,17141908,Shohizinda,attraction,39.6625419,66.9879823,14.7,6.7,16.2,ENE,addr:street=Shohizinda ko'chasi;historic=monument;name=Shohizinda;tourism=attraction;type=multipolygon;wikidata=Q671935;wikimedia_commons=Category:Shah-i-Zinda;wikipedia=ru:Шахи-Зинда
+node,4850912525,Shirinbeka Oqo maqbarasi,tomb / mausoleum node,39.6623235,66.9878205,0.8,-17.4,17.4,S,historic=tomb;name=Shirinbeka Oqo maqbarasi
+node,7334587184,,tomb / mausoleum node,39.6626321,66.9877518,-5.1,16.7,17.5,NNW,historic=tomb
+way,203544496,,gate / barrier,39.6625856,66.9879823,14.7,11.6,18.7,NE,barrier=fence
+node,4851348023,Shodimulk Oqo maqbarasi,tomb / mausoleum node,39.6623395,66.9876674,-12.3,-15.6,19.9,SW,historic=tomb;name=Shodimulk Oqo maqbarasi;wikidata=Q110319348;wikimedia_commons=Category:Shadi Mulk Aga Mausoleum (Shah-i-Zinda);wikipedia=ru:Мавзолей Шади-Мульк-Ака
+node,4851363023,Amir-zade,tomb / mausoleum node,39.6622542,66.9876610,-12.8,-25.1,28.2,SSW,historic=tomb;wikidata=Q25532200;wikimedia_commons=Category:Amirzoda Mausoleum (Shah-i-Zinda);wikipedia=ru:Мавзолей Эмир-Заде
+node,7334587180,Tug'li Tekin maqbarasi,tomb / mausoleum node,39.6622198,66.9878237,1.1,-28.9,28.9,S,historic=tomb;name=Tug'li Tekin maqbarasi;wikidata=Q20536482;wikimedia_commons=Category:Amir Hussein Mausoleum (Shah-i-Zinda);wikipedia=ru:Мавзолей Туглу-Текин (Эмира Хусейна)
+node,4851363922,Usto Nasafiy maqbarasi,tomb / mausoleum node,39.6627456,66.9878079,-0.2,29.3,29.3,N,historic=tomb;name=Usto Nasafiy maqbarasi;wikidata=Q110319344;wikimedia_commons=Category:Alim Nesefi Mausoleum (Shah-i-Zinda);wikipedia=ru:Мавзолей «Безымянный-1» (работы усто Алима Насафи)
+node,9648990317,free entry,tourism=information,39.6622916,66.9875055,-26.2,-20.9,33.5,SW,description=Проход через кладбище внутрь Мемориального комплекса;tourism=information
+node,10099050305,,viewpoint,39.6621715,66.9876520,-13.6,-34.2,36.8,SSW,tourism=viewpoint
+node,4851363923,Unknown-2,tomb / mausoleum node,39.6629100,66.9878450,2.9,47.4,47.5,N,historic=tomb;wikidata=Q110319346;wikimedia_commons=Category:Unknown mausoleum №2;wikipedia=ru:Мавзолей «Безымянный-2»
+way,167462759,Qosh gumbazli maqbara,tomb / mausoleum node,39.6619671,66.9877106,-8.6,-56.8,57.4,S,building=yes;historic=tomb;name=Qosh gumbazli maqbara
+way,1383279179,,gate / barrier,39.6620066,66.9881579,29.7,-52.4,60.3,SSE,barrier=fence
+node,12806309920,,gate / barrier,39.6620198,66.9881935,32.8,-51.0,60.6,SSE,barrier=gate
+node,7334623086,Amir Burunduq maqbarasi,tomb / mausoleum node,39.6630930,66.9879111,8.6,67.7,68.2,N,historic=tomb;name=Amir Burunduq maqbarasi;wikidata=Q12817976;wikimedia_commons=Category:Amir Burunduk Mausoleum (Shah-i-Zinda);wikipedia=ru:Мавзолей Эмира Бурундука
+relation,17141904,,attraction,39.6618759,66.9880893,23.9,-66.9,71.0,SSE,building=yes;tourism=attraction;type=multipolygon
+relation,17141903,Shohi Zinda masjidi,mosque / place of worship,39.6618117,66.9878799,5.9,-74.0,74.2,S,addr:full=Самарқанд шаҳар Шохи Зинда кўча 39;amenity=place_of_worship;building=yes;denomination=sunni;fixme=Самарқанд шаҳар Шохи Зинда кўча 39;name=Shohi Zinda masjidi;note=Шохи Зинда;religion=muslim;type=multipolygon
+way,203544250,Мавзолей Ходжи Ахмада,memorial,39.6630927,66.9882277,35.7,67.6,76.5,NNE,building=yes;historic=memorial;name=Мавзолей Ходжи Ахмада
+node,7334623085,,tomb / mausoleum node,39.6631131,66.9882263,35.6,69.9,78.4,NNE,historic=tomb;wikidata=Q20536429;wikimedia_commons=Category:Mausoleum Qassim-ibn-Abbas;wikipedia=ru:Мавзолей Кусама ибн Аббаса
+node,7334623087,,tomb / mausoleum node,39.6632098,66.9879991,16.1,80.6,82.2,NNE,historic=tomb
+node,10893266506,,shop,39.6617477,66.9879935,15.7,-81.0,82.5,S,"description=40,000 som for foreigners, 5000 for locals;shop=ticket"
+relation,17141906,Мечеть Шахи-Зинда,tomb / mausoleum node,39.6617079,66.9878277,1.4,-85.4,85.5,S,building=yes;historic=tomb;name=Мечеть Шахи-Зинда;type=multipolygon
+node,4851363924,Tuman Oko,tomb / mausoleum node,39.6632895,66.9880355,19.3,89.4,91.4,NNE,historic=tomb
+node,14201736446,,shelter,39.6631122,66.9885108,60.0,69.8,92.0,NE,amenity=shelter;bench=yes
+node,4851348025,Kutlug Oko,tomb / mausoleum node,39.6632997,66.9882154,34.7,90.5,96.9,NNE,historic=tomb;wikidata=Q65283793;wikimedia_commons=Category:Koutloug Aka Mausoleum (Shah-i-Zinda);wikipedia=ru:Мавзолей 1360/1361 годов
+node,5409432670,,gate / barrier,39.6633822,66.9879904,15.4,99.6,100.8,N,access=no;barrier=gate
+node,4727712989,Khwaja Ahmad,tomb / mausoleum node,39.6633997,66.9881498,29.1,101.6,105.6,NNE,historic=tomb;wikidata=Q20536495;wikimedia_commons=Category:Khodja-Akhmad Mausoleum (Shah-i-Zinda);wikipedia=ru:Мавзолей Ходжи Ахмада
+node,6909877785,,viewpoint,39.6626528,66.9890231,103.9,19.0,105.6,E,tourism=viewpoint
+node,12172501415,,gift / souvenir shop,39.6618388,66.9887389,79.5,-71.0,106.6,SE,outdoor_seating=no;shop=gift
+node,8538141918,Qadimgi Hammomning xarobalari,hammam ruins,39.6614984,66.9878061,-0.4,-108.6,108.6,S,name=Qadimgi Hammomning xarobalari;tourism=attraction
+way,412643844,Ancient Hammam ruins,hammam ruins,39.6614989,66.9878011,-0.8,-108.6,108.6,S,addr:street=Shohizinda ko'chasi;historic=archaeological_site;name=Ancient Hammam ruins
+node,12172495823,,gift / souvenir shop,39.6618669,66.9888316,87.5,-67.9,110.7,SE,outdoor_seating=no;shop=gift
+way,203544769,,parking,39.6617998,66.9889526,97.8,-75.3,123.5,SE,amenity=parking;parking=surface
+node,5606543723,,toilets,39.6620261,66.9891947,118.6,-50.3,128.8,ESE,amenity=toilets;fee=yes
+way,1383279183,,gate / barrier,39.6625024,66.9893671,133.4,2.4,133.4,E,barrier=fence
+way,1230823588,,city wall trace,39.6629184,66.9894008,136.3,48.4,144.6,ENE,historic=citywalls
+way,203451260,,gate / barrier,39.6638248,66.9869787,-71.3,148.6,164.8,NNW,barrier=fence
+way,412644240,SHOHI ZINDA HOTEL,hotel,39.6613232,66.9892198,120.7,-128.0,175.9,SE,addr:city=SAMARKAND;addr:housenumber=1;addr:postcode=140100;addr:street=Shohizinda ko'chasi;building=yes;building:levels=1;level=3;mobile=998770339500;name=SHOHI ZINDA HOTEL;opening_hours=24/7;operator=SHOHI ZINDA HOTEL;operator:type=private;tourism=hotel
+way,614040778,,parking,39.6617574,66.9896560,158.1,-80.0,177.2,ESE,amenity=parking
+way,1230823589,,city wall trace,39.6627800,66.9856727,-183.2,33.1,186.2,W,historic=citywalls
+node,12806309922,,gate / barrier,39.6639270,66.9896262,155.6,159.9,223.1,NE,barrier=gate
+node,9980417325,,restaurant,39.6620849,66.9904669,227.6,-43.8,231.8,E,amenity=restaurant
+node,10062777217,Алишер,hotel,39.6613088,66.9855643,-192.5,-129.6,232.1,SW,name=Алишер;tourism=hotel
+way,1383279184,,gate / barrier,39.6632786,66.9903980,221.7,88.2,238.6,ENE,barrier=fence
+way,412647417,,parking,39.6622940,66.9906432,242.7,-20.7,243.6,E,amenity=parking
+way,201532317,Shahi Zinda Autostation,bus station,39.6626489,66.9906965,247.3,18.6,248.0,E,amenity=bus_station;bus=yes;internet_access=no;internet_access:fee=no;name=Shahi Zinda Autostation;parking=surface;public_transport=station;surface=asphalt
+way,309252690,,fuel station,39.6616901,66.9908147,257.4,-87.4,271.9,ESE,amenity=fuel;building=yes
+node,4741525434,,amenity=car_wash,39.6630502,66.9909891,272.4,62.9,279.5,ENE,amenity=car_wash
+way,628093050,,barrier=wall,39.6638022,66.9907072,248.2,146.1,288.0,ENE,barrier=wall;height=6
+way,614047170,,mosque / place of worship,39.6639154,66.9907466,251.6,158.6,297.4,ENE,amenity=place_of_worship;building=yes;religion=jewish
+way,614046550,Jewish Arch,monument,39.6636909,66.9909794,271.5,133.8,302.7,ENE,historic=monument;name=Jewish Arch
+node,10881900203,Azaliya Hostel,hostel,39.6597248,66.9875546,-22.0,-304.7,305.4,S,name=Azaliya Hostel;tourism=hostel
+way,622201281,,parking,39.6623431,66.9841506,-313.7,-15.2,314.0,W,amenity=parking
+node,11824705112,Nur Hostel,hostel,39.6594870,66.9882325,36.1,-330.9,332.9,S,description=quiet and cozy place;name=Nur Hostel;tourism=hostel
+way,1186558718,Maxsumbobo maqbarasi,tomb / mausoleum node,39.6639204,66.9842939,-301.4,159.1,340.8,WNW,building=yes;historic=tomb;level=2;name=Maxsumbobo maqbarasi;tomb=mausoleum;wikipedia=uz:Maxsumbobo maqbarasi
+way,614046481,,mosque / place of worship,39.6643047,66.9910239,275.4,201.6,341.3,NE,amenity=place_of_worship;building=yes;religion=jewish
+way,110296439,Afrosiyob,historic=ruins,39.6704511,66.9879906,15.4,881.0,881.2,N,boundary=national_park;historic=ruins;name=Afrosiyob;natural=grassland;wikidata=Q2167520;wikimedia_commons=Category:Afrasiyab (Samarkand);wikipedia=uz:Afrosiyob

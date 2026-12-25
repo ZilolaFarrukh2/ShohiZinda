@@ -1,0 +1,4 @@
+zone_m,inner_m,outer_m,ring_area_m2,buildings,footprint_m2,coverage_pct,method
+0-250,0,250,196350,67,9565,4.87,area-weighted footprint centroid; OSM footprint area sum / ring area
+250-500,250,500,589049,281,46565,7.91,area-weighted footprint centroid; OSM footprint area sum / ring area
+0-500,0,500,785398,348,56130,7.15,area-weighted footprint centroid; OSM footprint area sum / ring area

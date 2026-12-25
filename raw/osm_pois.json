@@ -1,0 +1,804 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API via overpass-rust v.0.3.6",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-24T18:17:30Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 4727712989,
+  "lat": 39.6633997,
+  "lon": 66.9881498,
+  "tags": {
+    "historic": "tomb",
+    "name:en": "Khwaja Ahmad",
+    "wikidata": "Q20536495",
+    "wikimedia_commons": "Category:Khodja-Akhmad Mausoleum (Shah-i-Zinda)",
+    "wikipedia": "ru:Мавзолей Ходжи Ахмада"
+  }
+},
+{
+  "type": "node",
+  "id": 4741525434,
+  "lat": 39.6630502,
+  "lon": 66.9909891,
+  "tags": {
+    "amenity": "car_wash"
+  }
+},
+{
+  "type": "node",
+  "id": 4850912525,
+  "lat": 39.6623235,
+  "lon": 66.9878205,
+  "tags": {
+    "historic": "tomb",
+    "name": "Shirinbeka Oqo maqbarasi",
+    "name:en": "Shirin Beka Oka",
+    "name:fa": "مقبره شیرین بک آغا",
+    "name:ru": "Мавзолей Ширин-Бика-Ака",
+    "name:tr": "Şirinbek Ağa Makberesi"
+  }
+},
+{
+  "type": "node",
+  "id": 4851348023,
+  "lat": 39.6623395,
+  "lon": 66.9876674,
+  "tags": {
+    "historic": "tomb",
+    "name": "Shodimulk Oqo maqbarasi",
+    "name:en": "Shodi Mulk Oko",
+    "name:fa": "مقبره شادملک آقا",
+    "name:ru": "Мавзолей Шади-Мульк-Ака",
+    "name:tr": "Şad-i Mülk Ağa Mezarı",
+    "wikidata": "Q110319348",
+    "wikimedia_commons": "Category:Shadi Mulk Aga Mausoleum (Shah-i-Zinda)",
+    "wikipedia": "ru:Мавзолей Шади-Мульк-Ака"
+  }
+},
+{
+  "type": "node",
+  "id": 4851348024,
+  "lat": 39.6624033,
+  "lon": 66.9878191,
+  "tags": {
+    "historic": "tomb",
+    "name": "Sakkiz qirrali maqbara",
+    "name:fa": "مقبره هشت ضلعی",
+    "name:ru": "Мавзолей Восьмигранник",
+    "name:tr": "Sekizgen Türbe",
+    "wikidata": "Q20536425",
+    "wikimedia_commons": "Category:Octagonal Mausoleum (Shah-i-Zinda)",
+    "wikipedia": "ru:Мавзолей «Восьмигранник»"
+  }
+},
+{
+  "type": "node",
+  "id": 4851348025,
+  "lat": 39.6632997,
+  "lon": 66.9882154,
+  "tags": {
+    "historic": "tomb",
+    "name:en": "Kutlug Oko",
+    "wikidata": "Q65283793",
+    "wikimedia_commons": "Category:Koutloug Aka Mausoleum (Shah-i-Zinda)",
+    "wikipedia": "ru:Мавзолей 1360/1361 годов"
+  }
+},
+{
+  "type": "node",
+  "id": 4851363023,
+  "lat": 39.6622542,
+  "lon": 66.9876610,
+  "tags": {
+    "historic": "tomb",
+    "name:en": "Amir-zade",
+    "name:ru": "Мавзолей Амир-Заде",
+    "wikidata": "Q25532200",
+    "wikimedia_commons": "Category:Amirzoda Mausoleum (Shah-i-Zinda)",
+    "wikipedia": "ru:Мавзолей Эмир-Заде"
+  }
+},
+{
+  "type": "node",
+  "id": 4851363922,
+  "lat": 39.6627456,
+  "lon": 66.9878079,
+  "tags": {
+    "historic": "tomb",
+    "name": "Usto Nasafiy maqbarasi",
+    "name:en": "Usto Ali Nesefi",
+    "name:fa": "مقبره استاد عالم نسفی",
+    "name:ru": "Мавзолей мастера Алима Несефи",
+    "name:tr": "Ustad Alim Nesefi Türbesi",
+    "wikidata": "Q110319344",
+    "wikimedia_commons": "Category:Alim Nesefi Mausoleum (Shah-i-Zinda)",
+    "wikipedia": "ru:Мавзолей «Безымянный-1» (работы усто Алима Насафи)"
+  }
+},
+{
+  "type": "node",
+  "id": 4851363923,
+  "lat": 39.6629100,
+  "lon": 66.9878450,
+  "tags": {
+    "historic": "tomb",
+    "name:en": "Unknown-2",
+    "name:ru": "Безымянный мавзолей № 2",
+    "name:tr": "Anonim Türbe",
+    "wikidata": "Q110319346",
+    "wikimedia_commons": "Category:Unknown mausoleum №2",
+    "wikipedia": "ru:Мавзолей «Безымянный-2»"
+  }
+},
+{
+  "type": "node",
+  "id": 4851363924,
+  "lat": 39.6632895,
+  "lon": 66.9880355,
+  "tags": {
+    "historic": "tomb",
+    "name:en": "Tuman Oko",
+    "name:ru": "Мавзолей Туман-ака"
+  }
+},
+{
+  "type": "node",
+  "id": 5409432670,
+  "lat": 39.6633822,
+  "lon": 66.9879904,
+  "tags": {
+    "access": "no",
+    "barrier": "gate"
+  }
+},
+{
+  "type": "node",
+  "id": 5606543723,
+  "lat": 39.6620261,
+  "lon": 66.9891947,
+  "tags": {
+    "amenity": "toilets",
+    "fee": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 6745527033,
+  "lat": 39.6624830,
+  "lon": 66.9877072,
+  "tags": {
+    "historic": "tomb"
+  }
+},
+{
+  "type": "node",
+  "id": 6909877785,
+  "lat": 39.6626528,
+  "lon": 66.9890231,
+  "tags": {
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 7334587180,
+  "lat": 39.6622198,
+  "lon": 66.9878237,
+  "tags": {
+    "historic": "tomb",
+    "name": "Tug'li Tekin maqbarasi",
+    "name:fa": "مقبره توغلی تکین",
+    "name:ru": "Мавзолей Туглу-Текин",
+    "name:tr": "Tuğlu Tekin Mezarı",
+    "wikidata": "Q20536482",
+    "wikimedia_commons": "Category:Amir Hussein Mausoleum (Shah-i-Zinda)",
+    "wikipedia": "ru:Мавзолей Туглу-Текин (Эмира Хусейна)"
+  }
+},
+{
+  "type": "node",
+  "id": 7334587181,
+  "lat": 39.6624227,
+  "lon": 66.9877059,
+  "tags": {
+    "historic": "tomb"
+  }
+},
+{
+  "type": "node",
+  "id": 7334587182,
+  "lat": 39.6624783,
+  "lon": 66.9878878,
+  "tags": {
+    "historic": "tomb"
+  }
+},
+{
+  "type": "node",
+  "id": 7334587183,
+  "lat": 39.6625785,
+  "lon": 66.9877260,
+  "tags": {
+    "historic": "tomb"
+  }
+},
+{
+  "type": "node",
+  "id": 7334587184,
+  "lat": 39.6626321,
+  "lon": 66.9877518,
+  "tags": {
+    "historic": "tomb"
+  }
+},
+{
+  "type": "node",
+  "id": 7334623085,
+  "lat": 39.6631131,
+  "lon": 66.9882263,
+  "tags": {
+    "historic": "tomb",
+    "wikidata": "Q20536429",
+    "wikimedia_commons": "Category:Mausoleum Qassim-ibn-Abbas",
+    "wikipedia": "ru:Мавзолей Кусама ибн Аббаса"
+  }
+},
+{
+  "type": "node",
+  "id": 7334623086,
+  "lat": 39.6630930,
+  "lon": 66.9879111,
+  "tags": {
+    "historic": "tomb",
+    "name": "Amir Burunduq maqbarasi",
+    "name:fa": "مقبره امیر بروندوق",
+    "name:ru": "Мавзолей эмира Бурундука",
+    "name:tr": "Emir Burunduk Mezarı",
+    "wikidata": "Q12817976",
+    "wikimedia_commons": "Category:Amir Burunduk Mausoleum (Shah-i-Zinda)",
+    "wikipedia": "ru:Мавзолей Эмира Бурундука"
+  }
+},
+{
+  "type": "node",
+  "id": 7334623087,
+  "lat": 39.6632098,
+  "lon": 66.9879991,
+  "tags": {
+    "historic": "tomb",
+    "name:ru": "Мечеть Туман-ака"
+  }
+},
+{
+  "type": "node",
+  "id": 8538141918,
+  "lat": 39.6614984,
+  "lon": 66.9878061,
+  "tags": {
+    "name": "Qadimgi Hammomning xarobalari",
+    "name:en": "Ancient Hammam ruins",
+    "name:fa": "بقایای حمام تاریخی",
+    "name:ru": "Руины древнего хаммама",
+    "name:tr": "Eski Hamam Kalıntıları",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 9648990317,
+  "lat": 39.6622916,
+  "lon": 66.9875055,
+  "tags": {
+    "description": "Проход через кладбище внутрь Мемориального комплекса",
+    "name:en": "free entry",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 9980417325,
+  "lat": 39.6620849,
+  "lon": 66.9904669,
+  "tags": {
+    "amenity": "restaurant"
+  }
+},
+{
+  "type": "node",
+  "id": 10062777217,
+  "lat": 39.6613088,
+  "lon": 66.9855643,
+  "tags": {
+    "name": "Алишер",
+    "name:en": "Alisher Hotel",
+    "name:ru": "Алишер",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 10099050305,
+  "lat": 39.6621715,
+  "lon": 66.9876520,
+  "tags": {
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 10881900203,
+  "lat": 39.6597248,
+  "lon": 66.9875546,
+  "tags": {
+    "name": "Azaliya Hostel",
+    "tourism": "hostel"
+  }
+},
+{
+  "type": "node",
+  "id": 10893266506,
+  "lat": 39.6617477,
+  "lon": 66.9879935,
+  "tags": {
+    "description": "40,000 som for foreigners, 5000 for locals",
+    "shop": "ticket"
+  }
+},
+{
+  "type": "node",
+  "id": 11824705112,
+  "lat": 39.6594870,
+  "lon": 66.9882325,
+  "tags": {
+    "description": "quiet and cozy place",
+    "name": "Nur Hostel",
+    "tourism": "hostel"
+  }
+},
+{
+  "type": "node",
+  "id": 12172495823,
+  "lat": 39.6618669,
+  "lon": 66.9888316,
+  "tags": {
+    "outdoor_seating": "no",
+    "shop": "gift"
+  }
+},
+{
+  "type": "node",
+  "id": 12172501415,
+  "lat": 39.6618388,
+  "lon": 66.9887389,
+  "tags": {
+    "outdoor_seating": "no",
+    "shop": "gift"
+  }
+},
+{
+  "type": "node",
+  "id": 12806309920,
+  "lat": 39.6620198,
+  "lon": 66.9881935,
+  "tags": {
+    "barrier": "gate"
+  }
+},
+{
+  "type": "node",
+  "id": 12806309922,
+  "lat": 39.6639270,
+  "lon": 66.9896262,
+  "tags": {
+    "barrier": "gate"
+  }
+},
+{
+  "type": "node",
+  "id": 14201736446,
+  "lat": 39.6631122,
+  "lon": 66.9885108,
+  "tags": {
+    "amenity": "shelter",
+    "bench": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 110296439,
+  "center": {
+    "lat": 39.6704511,
+    "lon": 66.9879906
+  },
+  "tags": {
+    "boundary": "national_park",
+    "historic": "ruins",
+    "name": "Afrosiyob",
+    "name:en": "Afrasiyab",
+    "name:fa": "افراسیاب",
+    "name:ru": "Афрасиаб",
+    "natural": "grassland",
+    "wikidata": "Q2167520",
+    "wikimedia_commons": "Category:Afrasiyab (Samarkand)",
+    "wikipedia": "uz:Afrosiyob"
+  }
+},
+{
+  "type": "way",
+  "id": 167462759,
+  "center": {
+    "lat": 39.6619671,
+    "lon": 66.9877106
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "tomb",
+    "name": "Qosh gumbazli maqbara",
+    "name:en": "Ulugh Ulzhaoyim",
+    "name:fa": "مقبره قوش گنبدلی",
+    "name:it": "mausoleo Ulugh Ulzhaoyim",
+    "name:ru": "Двухкупольный мавзолей",
+    "name:tr": "Kuş Kümbetli Makbere"
+  }
+},
+{
+  "type": "way",
+  "id": 201532317,
+  "center": {
+    "lat": 39.6626489,
+    "lon": 66.9906965
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "internet_access": "no",
+    "internet_access:fee": "no",
+    "name": "Shahi Zinda Autostation",
+    "name:en": "\"Shahi-Zinda\" bus station",
+    "name:ru": "Автостанция \"Шахи-Зинда",
+    "parking": "surface",
+    "public_transport": "station",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 203451260,
+  "center": {
+    "lat": 39.6638248,
+    "lon": 66.9869787
+  },
+  "tags": {
+    "barrier": "fence"
+  }
+},
+{
+  "type": "way",
+  "id": 203544250,
+  "center": {
+    "lat": 39.6630927,
+    "lon": 66.9882277
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "memorial",
+    "name": "Мавзолей Ходжи Ахмада",
+    "name:en": "Shrine complex of Qutham b. Abbas"
+  }
+},
+{
+  "type": "way",
+  "id": 203544496,
+  "center": {
+    "lat": 39.6625856,
+    "lon": 66.9879823
+  },
+  "tags": {
+    "barrier": "fence"
+  }
+},
+{
+  "type": "way",
+  "id": 203544769,
+  "center": {
+    "lat": 39.6617998,
+    "lon": 66.9889526
+  },
+  "tags": {
+    "amenity": "parking",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 309252690,
+  "center": {
+    "lat": 39.6616901,
+    "lon": 66.9908147
+  },
+  "tags": {
+    "amenity": "fuel",
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 412643844,
+  "center": {
+    "lat": 39.6614989,
+    "lon": 66.9878011
+  },
+  "tags": {
+    "addr:street": "Shohizinda ko'chasi",
+    "historic": "archaeological_site",
+    "name": "Ancient Hammam ruins",
+    "name:ru": "Руины древнего Хаммама"
+  }
+},
+{
+  "type": "way",
+  "id": 412644240,
+  "center": {
+    "lat": 39.6613232,
+    "lon": 66.9892198
+  },
+  "tags": {
+    "addr:city": "SAMARKAND",
+    "addr:housenumber": "1",
+    "addr:postcode": "140100",
+    "addr:street": "Shohizinda ko'chasi",
+    "building": "yes",
+    "building:levels": "1",
+    "level": "3",
+    "mobile": "998770339500",
+    "name": "SHOHI ZINDA HOTEL",
+    "opening_hours": "24/7",
+    "operator": "SHOHI ZINDA HOTEL",
+    "operator:type": "private",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 412647417,
+  "center": {
+    "lat": 39.6622940,
+    "lon": 66.9906432
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 614040778,
+  "center": {
+    "lat": 39.6617574,
+    "lon": 66.9896560
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 614046481,
+  "center": {
+    "lat": 39.6643047,
+    "lon": 66.9910239
+  },
+  "tags": {
+    "amenity": "place_of_worship",
+    "building": "yes",
+    "religion": "jewish"
+  }
+},
+{
+  "type": "way",
+  "id": 614046550,
+  "center": {
+    "lat": 39.6636909,
+    "lon": 66.9909794
+  },
+  "tags": {
+    "historic": "monument",
+    "name": "Jewish Arch"
+  }
+},
+{
+  "type": "way",
+  "id": 614047170,
+  "center": {
+    "lat": 39.6639154,
+    "lon": 66.9907466
+  },
+  "tags": {
+    "amenity": "place_of_worship",
+    "building": "yes",
+    "religion": "jewish"
+  }
+},
+{
+  "type": "way",
+  "id": 622201281,
+  "center": {
+    "lat": 39.6623431,
+    "lon": 66.9841506
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 628093050,
+  "center": {
+    "lat": 39.6638022,
+    "lon": 66.9907072
+  },
+  "tags": {
+    "barrier": "wall",
+    "height": "6"
+  }
+},
+{
+  "type": "way",
+  "id": 1186558718,
+  "center": {
+    "lat": 39.6639204,
+    "lon": 66.9842939
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "tomb",
+    "level": "2",
+    "name": "Maxsumbobo maqbarasi",
+    "name:en": "Makhsumbobo Mausoleum",
+    "name:ru": "Мавзолей Махсумбобо",
+    "tomb": "mausoleum",
+    "wikipedia": "uz:Maxsumbobo maqbarasi"
+  }
+},
+{
+  "type": "way",
+  "id": 1230823588,
+  "center": {
+    "lat": 39.6629184,
+    "lon": 66.9894008
+  },
+  "tags": {
+    "historic": "citywalls"
+  }
+},
+{
+  "type": "way",
+  "id": 1230823589,
+  "center": {
+    "lat": 39.6627800,
+    "lon": 66.9856727
+  },
+  "tags": {
+    "historic": "citywalls"
+  }
+},
+{
+  "type": "way",
+  "id": 1383279179,
+  "center": {
+    "lat": 39.6620066,
+    "lon": 66.9881579
+  },
+  "tags": {
+    "barrier": "fence"
+  }
+},
+{
+  "type": "way",
+  "id": 1383279183,
+  "center": {
+    "lat": 39.6625024,
+    "lon": 66.9893671
+  },
+  "tags": {
+    "barrier": "fence"
+  }
+},
+{
+  "type": "way",
+  "id": 1383279184,
+  "center": {
+    "lat": 39.6632786,
+    "lon": 66.9903980
+  },
+  "tags": {
+    "barrier": "fence"
+  }
+},
+{
+  "type": "relation",
+  "id": 17141903,
+  "center": {
+    "lat": 39.6618117,
+    "lon": 66.9878799
+  },
+  "tags": {
+    "addr:full": "Самарқанд шаҳар Шохи Зинда кўча 39",
+    "amenity": "place_of_worship",
+    "building": "yes",
+    "denomination": "sunni",
+    "fixme": "Самарқанд шаҳар Шохи Зинда кўча 39",
+    "name": "Shohi Zinda masjidi",
+    "name:fa": "مسجد شاه زنده",
+    "name:ru": "Мечеть Шахи-Зинда",
+    "name:tr": "Şah-i Zinde Camii",
+    "note": "Шохи Зинда",
+    "religion": "muslim",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 17141904,
+  "center": {
+    "lat": 39.6618759,
+    "lon": 66.9880893
+  },
+  "tags": {
+    "building": "yes",
+    "name:fa": "مدرسه دینی دولت قوش بگی",
+    "name:ru": "Медресе Давлета-Кушбеги",
+    "name:tr": "Devlet Kuşbeği Medresesi",
+    "tourism": "attraction",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 17141906,
+  "center": {
+    "lat": 39.6617079,
+    "lon": 66.9878277
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "tomb",
+    "name": "Мечеть Шахи-Зинда",
+    "name:en": "Mosque",
+    "name:fa": "مسجد شاه زنده",
+    "name:tr": "Şah-i Zinde Camii",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 17141908,
+  "center": {
+    "lat": 39.6625419,
+    "lon": 66.9879823
+  },
+  "tags": {
+    "addr:street": "Shohizinda ko'chasi",
+    "historic": "monument",
+    "name": "Shohizinda",
+    "name:en": "Shah-i-Zinda",
+    "name:es": "Shaji Zinda (Complejo monumental)",
+    "name:fa": "آرامگاه شاه زنده",
+    "name:fr": "Chah e Zindeh",
+    "name:ru": "Шахи-Зинда",
+    "name:uz": "Shohizinda",
+    "name:zh": "沙赫靜達 陵墓群",
+    "tourism": "attraction",
+    "type": "multipolygon",
+    "wikidata": "Q671935",
+    "wikimedia_commons": "Category:Shah-i-Zinda",
+    "wikipedia": "ru:Шахи-Зинда"
+  }
+}
+
+  ]
+}

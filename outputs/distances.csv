@@ -1,0 +1,9 @@
+key,destination,lat,lon,east_m,north_m,direction,direct_m,foot_m,detour_m,detour_pct,minutes_at_4_5kmh,osrm_duration_s,status,coordinate_source
+siab_bazaar,Siab Bazaar,39.6627889,66.9805432,-622.8,34.0,W,623,889,266,42.6,11.8,711.4,COMPUTED,Wikipedia / OSM Siab bazaar point
+hazrat_khizr,Hazrat Khizr Mosque,39.6634216,66.9833227,-384.6,104.0,WNW,398,684,286,71.9,9.1,547.8,COMPUTED,OSM node
+bibi_khanym,Bibi-Khanym Mosque,39.6605556,66.9791667,-740.8,-212.8,WSW,770,1115,345,44.8,14.9,892.5,COMPUTED,OSM node
+registan,Registan,39.6547222,66.9755556,-1050.2,-857.6,SW,1358,1844,485,35.7,24.6,1475.3,COMPUTED,OSM node
+afrasiab_site,Afrasiab - ancient site,39.6713889,66.9877778,-2.8,984.7,N,991,2030,1039,104.9,27.1,1624,COMPUTED,OSM historic=ruins / Wikipedia
+afrasiab_museum,Afrasiab Museum,39.6694058,66.9933439,474.2,765.5,NNE,904,1209,305,33.7,16.1,967.2,COMPUTED,OSM node
+gur_emir,Gur-e-Amir,39.6483333,66.9688889,-1621.5,-1563.9,SW,2258,3038,780,34.5,40.5,2430.8,COMPUTED,OSM node
+ulugh_beg_observatory,Ulugh Beg Observatory,39.6750000,67.0050000,1473.0,1383.9,NE,2025,2489,464,22.9,33.2,1991.2,COMPUTED,OSM node

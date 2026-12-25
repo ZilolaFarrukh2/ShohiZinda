@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (4065521 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="2134679432" visible="true" version="3" changeset="145074503" timestamp="2023-12-13T13:00:09Z" user="Aka_Bob" uid="415497" lat="39.6617358" lon="66.9882927"/>
+ <node id="2134679436" visible="true" version="2" changeset="56317298" timestamp="2018-02-13T08:47:08Z" user="Aka_Bob" uid="415497" lat="39.6622307" lon="66.9879576"/>
+ <node id="2134679445" visible="true" version="2" changeset="56317298" timestamp="2018-02-13T08:47:08Z" user="Aka_Bob" uid="415497" lat="39.6634457" lon="66.9881448"/>
+ <node id="2134679446" visible="true" version="2" changeset="56317298" timestamp="2018-02-13T08:47:08Z" user="Aka_Bob" uid="415497" lat="39.6626207" lon="66.9876276"/>
+ <node id="2134679447" visible="true" version="2" changeset="56317298" timestamp="2018-02-13T08:47:08Z" user="Aka_Bob" uid="415497" lat="39.6629683" lon="66.9876802"/>
+ <node id="2134679448" visible="true" version="2" changeset="56317298" timestamp="2018-02-13T08:47:08Z" user="Aka_Bob" uid="415497" lat="39.6634354" lon="66.9882028"/>
+ <node id="2134679449" visible="true" version="4" changeset="101345525" timestamp="2021-03-19T18:00:35Z" user="cs_slavik" uid="10196162" lat="39.6617254" lon="66.9876320"/>
+ <node id="2134679462" visible="true" version="2" changeset="56317298" timestamp="2018-02-13T08:47:08Z" user="Aka_Bob" uid="415497" lat="39.6632629" lon="66.9883847"/>
+ <node id="2135567006" visible="true" version="3" changeset="101345525" timestamp="2021-03-19T18:00:35Z" user="cs_slavik" uid="10196162" lat="39.6617083" lon="66.9877387"/>
+ <node id="2135567015" visible="true" version="2" changeset="56317298" timestamp="2018-02-13T08:47:08Z" user="Aka_Bob" uid="415497" lat="39.6627010" lon="66.9881104"/>
+ <node id="2135567018" visible="true" version="2" changeset="56317298" timestamp="2018-02-13T08:47:08Z" user="Aka_Bob" uid="415497" lat="39.6628962" lon="66.9883862"/>
+ <node id="2135567019" visible="true" version="2" changeset="56317298" timestamp="2018-02-13T08:47:08Z" user="Aka_Bob" uid="415497" lat="39.6630595" lon="66.9884471"/>
+ <node id="2135567021" visible="true" version="2" changeset="56317298" timestamp="2018-02-13T08:47:08Z" user="Aka_Bob" uid="415497" lat="39.6626925" lon="66.9881876"/>
+ <node id="2135567030" visible="true" version="3" changeset="101444933" timestamp="2021-03-21T15:36:15Z" user="cs_slavik" uid="10196162" lat="39.6622229" lon="66.9875201"/>
+ <node id="5409432651" visible="true" version="1" changeset="56317298" timestamp="2018-02-13T08:47:06Z" user="Aka_Bob" uid="415497" lat="39.6629034" lon="66.9883310"/>
+ <node id="5409432652" visible="true" version="1" changeset="56317298" timestamp="2018-02-13T08:47:06Z" user="Aka_Bob" uid="415497" lat="39.6628580" lon="66.9883177"/>
+ <node id="5409432653" visible="true" version="1" changeset="56317298" timestamp="2018-02-13T08:47:06Z" user="Aka_Bob" uid="415497" lat="39.6628703" lon="66.9882453"/>
+ <node id="5409432654" visible="true" version="1" changeset="56317298" timestamp="2018-02-13T08:47:06Z" user="Aka_Bob" uid="415497" lat="39.6620049" lon="66.9880516"/>
+ <node id="5409432655" visible="true" version="1" changeset="56317298" timestamp="2018-02-13T08:47:06Z" user="Aka_Bob" uid="415497" lat="39.6620393" lon="66.9881867"/>
+ <node id="5409432657" visible="true" version="1" changeset="56317298" timestamp="2018-02-13T08:47:06Z" user="Aka_Bob" uid="415497" lat="39.6616705" lon="66.9880539"/>
+ <node id="5409432658" visible="true" version="1" changeset="56317298" timestamp="2018-02-13T08:47:06Z" user="Aka_Bob" uid="415497" lat="39.6616457" lon="66.9877548"/>
+ <node id="5409432659" visible="true" version="2" changeset="101345525" timestamp="2021-03-19T18:00:35Z" user="cs_slavik" uid="10196162" lat="39.6616656" lon="66.9878881"/>
+ <node id="5409432660" visible="true" version="1" changeset="56317298" timestamp="2018-02-13T08:47:06Z" user="Aka_Bob" uid="415497" lat="39.6616380" lon="66.9878965"/>
+ <node id="5409432661" visible="true" version="2" changeset="101444933" timestamp="2021-03-21T15:36:15Z" user="cs_slavik" uid="10196162" lat="39.6623037" lon="66.9875174"/>
+ <node id="5409432662" visible="true" version="2" changeset="101444933" timestamp="2021-03-21T15:36:15Z" user="cs_slavik" uid="10196162" lat="39.6623411" lon="66.9875377"/>
+ <node id="5409432663" visible="true" version="1" changeset="56317298" timestamp="2018-02-13T08:47:06Z" user="Aka_Bob" uid="415497" lat="39.6628036" lon="66.9876928"/>
+ <node id="5409432664" visible="true" version="1" changeset="56317298" timestamp="2018-02-13T08:47:06Z" user="Aka_Bob" uid="415497" lat="39.6628539" lon="66.9876477"/>
+ <node id="5409432665" visible="true" version="1" changeset="56317298" timestamp="2018-02-13T08:47:06Z" user="Aka_Bob" uid="415497" lat="39.6629958" lon="66.9877467"/>
+ <node id="5409432666" visible="true" version="1" changeset="56317298" timestamp="2018-02-13T08:47:06Z" user="Aka_Bob" uid="415497" lat="39.6632229" lon="66.9878420"/>
+ <node id="5409432667" visible="true" version="1" changeset="56317298" timestamp="2018-02-13T08:47:06Z" user="Aka_Bob" uid="415497" lat="39.6634069" lon="66.9882662"/>
+ <node id="5409432668" visible="true" version="1" changeset="56317298" timestamp="2018-02-13T08:47:06Z" user="Aka_Bob" uid="415497" lat="39.6632199" lon="66.9879039"/>
+ <node id="5409432669" visible="true" version="1" changeset="56317298" timestamp="2018-02-13T08:47:06Z" user="Aka_Bob" uid="415497" lat="39.6634005" lon="66.9879981"/>
+ <node id="5409432670" visible="true" version="5" changeset="165765029" timestamp="2025-05-03T15:30:15Z" user="Dinamik" uid="39040" lat="39.6633822" lon="66.9879904">
+  <tag k="access" v="no"/>
+  <tag k="barrier" v="gate"/>
+ </node>
+ <node id="5409432713" visible="true" version="1" changeset="56317298" timestamp="2018-02-13T08:47:07Z" user="Aka_Bob" uid="415497" lat="39.6632666" lon="66.9879417"/>
+ <node id="8538141919" visible="true" version="2" changeset="146994853" timestamp="2024-02-02T18:12:19Z" user="MosKartograf" uid="382604" lat="39.6616544" lon="66.9879759">
+  <tag k="entrance" v="yes"/>
+ </node>
+ <node id="11142926025" visible="true" version="1" changeset="140356379" timestamp="2023-08-25T07:23:58Z" user="LakeVostok" uid="16853710" lat="39.6616622" lon="66.9880138"/>
+ <node id="12806309920" visible="true" version="1" changeset="165765029" timestamp="2025-05-03T15:30:15Z" user="Dinamik" uid="39040" lat="39.6620198" lon="66.9881935">
+  <tag k="barrier" v="gate"/>
+ </node>
+ <node id="12806309921" visible="true" version="1" changeset="165765029" timestamp="2025-05-03T15:30:15Z" user="Dinamik" uid="39040" lat="39.6620299" lon="66.9881497"/>
+ <way id="203544496" visible="true" version="12" changeset="165765029" timestamp="2025-05-03T15:30:15Z" user="Dinamik" uid="39040">
+  <nd ref="2134679449"/>
+  <nd ref="2135567030"/>
+  <nd ref="5409432661"/>
+  <nd ref="5409432662"/>
+  <nd ref="2134679446"/>
+  <nd ref="5409432663"/>
+  <nd ref="5409432664"/>
+  <nd ref="2134679447"/>
+  <nd ref="5409432665"/>
+  <nd ref="5409432666"/>
+  <nd ref="5409432668"/>
+  <nd ref="5409432713"/>
+  <nd ref="5409432670"/>
+  <nd ref="5409432669"/>
+  <nd ref="2134679445"/>
+  <nd ref="2134679448"/>
+  <nd ref="5409432667"/>
+  <nd ref="2134679462"/>
+  <nd ref="2135567019"/>
+  <nd ref="2135567018"/>
+  <nd ref="5409432651"/>
+  <nd ref="5409432652"/>
+  <nd ref="5409432653"/>
+  <nd ref="2135567021"/>
+  <nd ref="2135567015"/>
+  <nd ref="2134679436"/>
+  <nd ref="5409432654"/>
+  <nd ref="12806309921"/>
+  <nd ref="5409432655"/>
+  <nd ref="12806309920"/>
+  <nd ref="2134679432"/>
+  <tag k="barrier" v="fence"/>
+ </way>
+ <way id="919288025" visible="true" version="3" changeset="146994853" timestamp="2024-02-02T18:12:19Z" user="MosKartograf" uid="382604">
+  <nd ref="5409432657"/>
+  <nd ref="11142926025"/>
+  <nd ref="8538141919"/>
+  <nd ref="5409432660"/>
+  <nd ref="5409432659"/>
+ </way>
+ <way id="919288030" visible="true" version="2" changeset="146994853" timestamp="2024-02-02T18:12:19Z" user="MosKartograf" uid="382604">
+  <nd ref="5409432659"/>
+  <nd ref="5409432658"/>
+  <nd ref="2135567006"/>
+ </way>
+ <way id="1245629547" visible="true" version="1" changeset="146994853" timestamp="2024-02-02T18:12:19Z" user="MosKartograf" uid="382604">
+  <nd ref="2135567006"/>
+  <nd ref="2134679449"/>
+ </way>
+ <way id="1245629548" visible="true" version="1" changeset="146994853" timestamp="2024-02-02T18:12:19Z" user="MosKartograf" uid="382604">
+  <nd ref="2134679432"/>
+  <nd ref="5409432657"/>
+ </way>
+ <relation id="17141908" visible="true" version="2" changeset="173089468" timestamp="2025-10-10T11:22:55Z" user="Jobigutenburg" uid="10504312">
+  <member type="way" ref="1245629547" role="outer"/>
+  <member type="way" ref="203544496" role="outer"/>
+  <member type="way" ref="1245629548" role="outer"/>
+  <member type="way" ref="919288025" role="outer"/>
+  <member type="way" ref="919288030" role="outer"/>
+  <tag k="addr:street" v="Shohizinda ko'chasi"/>
+  <tag k="historic" v="monument"/>
+  <tag k="name" v="Shohizinda"/>
+  <tag k="name:en" v="Shah-i-Zinda"/>
+  <tag k="name:es" v="Shaji Zinda (Complejo monumental)"/>
+  <tag k="name:fa" v="آرامگاه شاه زنده"/>
+  <tag k="name:fr" v="Chah e Zindeh"/>
+  <tag k="name:ru" v="Шахи-Зинда"/>
+  <tag k="name:uz" v="Shohizinda"/>
+  <tag k="name:zh" v="沙赫靜達 陵墓群"/>
+  <tag k="tourism" v="attraction"/>
+  <tag k="type" v="multipolygon"/>
+  <tag k="wikidata" v="Q671935"/>
+  <tag k="wikimedia_commons" v="Category:Shah-i-Zinda"/>
+  <tag k="wikipedia" v="ru:Шахи-Зинда"/>
+ </relation>
+</osm>
